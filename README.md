@@ -17,3 +17,26 @@ source .venv/bin/activate
 pip install -r requirements.txt
 uvicorn app:app --reload
 ```
+## Architecture
+
+Candidate Resume
+↓
+Text Cleaning
+↓
+TF-IDF Vectorization
+↓
+Cosine Similarity
+↓
+Match Score Output
+## Example
+
+Candidate Skills:
+Python Machine Learning SQL
+
+Job Description:
+Machine Learning Python
+
+Output:
+
+Match Score: 2  
+Matched Skills: Python, Machine Learning
